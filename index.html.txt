@@ -1,0 +1,60 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CorpProject Manager - Corporate Project Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><span>CorpProject</span> Manager</a>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#features">Modules</a>
+        </div>
+        <div class="nav-buttons">
+            <a href="login.html" class="btn-outline">Login</a>
+            <a href="login.html" class="btn-primary">Sign Up</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Corporate Project Management System</h1>
+        <p>A complete full-stack solution that digitizes and automates corporate project workflows. Replace traditional manual tracking methods with a centralized online platform for effective collaboration, real-time monitoring, and data-driven decision making.</p>
+        <a href="login.html" class="btn-primary" style="padding: 12px 26px; border-radius: 6px; text-decoration: none; font-weight: 600;">Get Started</a>
+    </section>
+
+    <section id="features" class="features-section">
+        <h2>System Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Project Planning</h3>
+                <p>Create detailed project plans with milestones, timelines, and resource allocation.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Task Assignment</h3>
+                <p>Assign tasks to team members with clear deadlines and priority levels.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Progress Monitoring</h3>
+                <p>Real-time tracking of project progress and employee task status updates.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Role-Based Access</h3>
+                <p>Multi-user authentication with dedicated permissions for Admin, Manager, and Employee.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Reporting & Analytics</h3>
+                <p>Generate comprehensive reports on project status and employee productivity.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Collaboration Tools</h3>
+                <p>Centralized task comments and status history replacing scattered email threads.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
